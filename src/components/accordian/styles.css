@@ -1,0 +1,47 @@
+/* acc-wrapper: centers accordion on screen with vertical layout and spacing */
+.acc-wrapper {
+  display: flex;
+  height: 100vh; /* full screen height */
+  width: 100vw; /* full screen width */
+  justify-content: center; /* center horizontally */
+  align-items: center; /* center vertically */
+  flex-direction: column; /* stack items vertically */
+  gap: 20px; /* space between elements */
+}
+
+/* button: styled toggle button */
+.acc-wrapper button {
+  padding: 10px 20px;
+  background: #614101;
+  color: #fff;
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+/* accordian: main container with fixed width */
+.accordian {
+  width: 500px;
+}
+
+/* item: individual FAQ box with background and padding */
+.item {
+  background: #614101;
+  margin-bottom: 10px;
+  padding: 10px 20px;
+}
+
+/* title: question row, flex to space-between question and + sign */
+.title {
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* acc-content: answer text shown when open */
+.acc-content {
+  color: #ffffff;
+  height: auto;
+}

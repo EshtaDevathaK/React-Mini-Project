@@ -1,0 +1,9 @@
+/* ⭐ If star is active (selected or hovered) */
+.active {
+  color: #fff700; /* bright yellow */
+}
+
+/* ☆ If star is inactive (not selected) */
+.inactive {
+  color: #000000; /* black */
+}
